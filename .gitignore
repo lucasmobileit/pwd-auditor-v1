@@ -1,0 +1,25 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Configurações sensíveis (NUNCA SUBIR)
+.env
+
+# Arquivos locais e relatórios exportados
+findings.csv
+relatorio_seguranca.csv
+*.csv
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
